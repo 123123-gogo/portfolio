@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1280, height=769">
+<title>Gig Image - Bug Fix</title>
+<style>
+  body{
+    width:1280px;height:769px;margin:0;overflow:hidden;
+    font-family:'Inter',-apple-system,sans-serif;
+    background:linear-gradient(135deg,#0a0a1a 0%,#111827 50%,#0f172a 100%);
+    display:flex;align-items:center;justify-content:center;
+  }
+  .card{
+    width:1240px;height:730px;
+    background:linear-gradient(160deg,#0f1119 0%,#1a1d2e 100%);
+    border:1px solid rgba(99,102,241,0.25);
+    border-radius:28px;padding:50px 60px;
+    display:flex;gap:50px;align-items:center;
+    position:relative;overflow:hidden;
+  }
+  .card::before{
+    content:'';position:absolute;top:-100px;right:-100px;
+    width:500px;height:500px;
+    background:radial-gradient(circle,rgba(239,68,68,0.12),transparent 70%);
+    pointer-events:none;
+  }
+  .card::after{
+    content:'';position:absolute;bottom:-100px;left:-100px;
+    width:400px;height:400px;
+    background:radial-gradient(circle,rgba(99,102,241,0.1),transparent 70%);
+    pointer-events:none;
+  }
+  .left{flex:1;position:relative;z-index:1}
+  .badge{
+    display:inline-block;padding:8px 20px;border-radius:100px;
+    background:rgba(239,68,68,0.15);color:#f87171;
+    font-size:0.9rem;font-weight:700;margin-bottom:20px;
+    letter-spacing:1px;
+  }
+  h1{
+    font-size:3.2rem;font-weight:900;color:#fff;line-height:1.2;margin-bottom:16px;
+    letter-spacing:-1px;
+  }
+  h1 span{color:#818cf8}
+  .sub{
+    font-size:1.15rem;color:#94a3b8;margin-bottom:32px;max-width:520px;line-height:1.6;
+  }
+  .bullets{display:flex;flex-direction:column;gap:12px}
+  .bullet{display:flex;align-items:center;gap:12px;font-size:1rem;color:#cbd5e1}
+  .bullet-icon{
+    width:28px;height:28px;border-radius:8px;background:rgba(74,222,128,0.15);
+    display:flex;align-items:center;justify-content:center;font-size:0.9rem;flex-shrink:0;
+  }
+  .right{
+    width:380px;height:500px;
+    background:#1a1d30;border-radius:20px;border:1px solid rgba(255,255,255,0.08);
+    padding:30px;position:relative;z-index:1;
+    display:flex;flex-direction:column;gap:14px;
+  }
+  .code-line{height:10px;border-radius:5px;background:rgba(255,255,255,0.06)}
+  .code-line.red{background:rgba(239,68,68,0.3);width:85%;position:relative}
+  .code-line.red::after{content:'🐛';position:absolute;right:-30px;top:-8px;font-size:1.2rem}
+  .code-line.green{background:rgba(74,222,128,0.3);width:70%}
+  .code-line.fix{background:rgba(99,102,241,0.3);width:80%}
+  .fixed-badge{
+    margin-top:auto;padding:14px 20px;border-radius:12px;
+    background:rgba(74,222,128,0.1);border:1px solid rgba(74,222,128,0.3);
+    color:#4ade80;font-weight:700;text-align:center;font-size:1rem;
+  }
+  .price-tag{
+    position:absolute;top:40px;right:60px;
+    padding:12px 24px;border-radius:12px;
+    background:linear-gradient(135deg,#6366f1,#8b5cf6);
+    color:#fff;font-weight:800;font-size:1.3rem;z-index:2;
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="left">
+      <div class="badge">🔧 BUG FIXING EXPERT</div>
+      <h1>I <span>Fix</span> Your Website Bugs — <span>Fast</span></h1>
+      <p class="sub">HTML, CSS, JavaScript bugs fixed within hours. Clean code, no new bugs. 100% satisfaction guarantee.</p>
+      <div class="bullets">
+        <div class="bullet"><span class="bullet-icon">⚡</span> Fast delivery — most bugs fixed in 2-4 hours</div>
+        <div class="bullet"><span class="bullet-icon">✅</span> Clean fixes — no messy code, no breaking other things</div>
+        <div class="bullet"><span class="bullet-icon">💬</span> Clear communication — I explain what went wrong</div>
+        <div class="bullet"><span class="bullet-icon">📱</span> Responsive fixes — mobile + desktop checked</div>
+      </div>
+    </div>
+    <div class="right">
+      <div class="code-line" style="width:90%"></div>
+      <div class="code-line" style="width:75%"></div>
+      <div class="code-line red"></div>
+      <div class="code-line" style="width:60%"></div>
+      <div class="code-line" style="width:80%"></div>
+      <div class="code-line green"></div>
+      <div class="code-line fix"></div>
+      <div class="code-line" style="width:70%"></div>
+      <div class="code-line" style="width:85%"></div>
+      <div class="fixed-badge">✅ BUG FIXED — READY TO SHIP</div>
+    </div>
+    <div class="price-tag">From $30</div>
+  </div>
+</body>
+</html>

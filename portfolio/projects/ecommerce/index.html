@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LuxeCart — Premium Fashion</title>
+<style>
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Inter',-apple-system,sans-serif;background:#fafafa;color:#1a1a2e}
+  /* HEADER */
+  .header{background:#fff;border-bottom:1px solid #e5e7eb;padding:16px 40px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100}
+  .logo{font-size:1.5rem;font-weight:800;letter-spacing:-1px}
+  .header-links{display:flex;gap:28px;list-style:none}
+  .header-links a{color:#4b5563;text-decoration:none;font-weight:500;font-size:0.9rem}
+  .header-links a:hover{color:#000}
+  .header-icons{display:flex;gap:20px;align-items:center}
+  .cart-icon{position:relative;cursor:pointer}
+  .cart-badge{position:absolute;top:-8px;right:-10px;background:#ef4444;color:#fff;font-size:0.7rem;width:18px;height:18px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700}
+  /* HERO BANNER */
+  .banner{background:linear-gradient(135deg,#1a0a2e 0%,#2d1b4e 40%,#1a0533 100%);color:#fff;padding:56px 60px;display:flex;align-items:center;gap:40px}
+  .banner-text h2{font-size:2.8rem;font-weight:800;margin-bottom:12px;line-height:1.2}
+  .banner-text p{opacity:0.8;margin-bottom:24px;font-size:1.05rem}
+  .banner-btn{padding:12px 30px;background:#fff;color:#2d1b4e;border-radius:8px;text-decoration:none;font-weight:700;transition:0.3s;display:inline-block}
+  .banner-btn:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(255,255,255,0.2)}
+  .banner-visual{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
+  .bv-box{width:90px;height:110px;background:rgba(255,255,255,0.08);border-radius:12px}
+  /* FILTERS */
+  .filters{display:flex;gap:12px;padding:24px 40px;flex-wrap:wrap}
+  .filter-btn{padding:8px 20px;border-radius:100px;border:1px solid #d1d5db;background:#fff;cursor:pointer;font-size:0.85rem;transition:0.2s}
+  .filter-btn.active,.filter-btn:hover{background:#1a1a2e;color:#fff;border-color:#1a1a2e}
+  /* PRODUCT GRID */
+  .products{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:24px;padding:0 40px 60px}
+  .product-card{background:#fff;border-radius:16px;overflow:hidden;border:1px solid #e5e7eb;transition:0.3s;cursor:pointer}
+  .product-card:hover{transform:translateY(-6px);box-shadow:0 20px 50px rgba(0,0,0,0.1)}
+  .product-img{height:240px;display:flex;align-items:center;justify-content:center;font-size:3rem;position:relative}
+  .product-badge{position:absolute;top:12px;left:12px;padding:4px 12px;border-radius:100px;font-size:0.7rem;font-weight:700;color:#fff}
+  .badge-sale{background:#ef4444}.badge-new{background:#8b5cf6}.badge-hot{background:#f59e0b}
+  .product-info{padding:16px 20px 20px}
+  .product-brand{font-size:0.8rem;color:#6b7280;margin-bottom:4px}
+  .product-name{font-weight:600;margin-bottom:8px}
+  .product-price{font-weight:800;font-size:1.2rem}
+  .product-price s{font-weight:400;color:#9ca3af;font-size:0.85rem;margin-left:6px}
+  .product-colors{display:flex;gap:6px;margin-top:12px}
+  .color-dot{width:16px;height:16px;border-radius:50%;border:2px solid #e5e7eb}
+  /* FOOTER */
+  footer{background:#fff;border-top:1px solid #e5e7eb;padding:30px 40px;text-align:center;color:#6b7280;font-size:0.85rem}
+  @media(max-width:768px){
+    .header{padding:12px 20px}.header-links{display:none}
+    .banner{flex-direction:column;padding:40px 20px}
+    .products{padding:0 20px 40px}
+    .filters{padding:16px 20px}
+  }
+</style>
+</head>
+<body>
+  <header class="header">
+    <div class="logo">LuxeCart</div>
+    <ul class="header-links">
+      <li><a href="#">Men</a></li><li><a href="#">Women</a></li><li><a href="#">New</a></li><li><a href="#">Sale</a></li><li><a href="#">About</a></li>
+    </ul>
+    <div class="header-icons">
+      <span style="cursor:pointer">🔍</span>
+      <span class="cart-icon">🛒 <span class="cart-badge">3</span></span>
+    </div>
+  </header>
+  <section class="banner">
+    <div class="banner-text">
+      <h2>Summer Collection<br>2026</h2>
+      <p>Up to 40% off. Limited time only.</p>
+      <a href="#" class="banner-btn">Shop Now →</a>
+    </div>
+    <div class="banner-visual">
+      <div class="bv-box"></div><div class="bv-box"></div><div class="bv-box"></div>
+      <div class="bv-box"></div><div class="bv-box"></div><div class="bv-box"></div>
+    </div>
+  </section>
+  <div class="filters">
+    <button class="filter-btn active">All</button>
+    <button class="filter-btn">T-Shirts</button>
+    <button class="filter-btn">Hoodies</button>
+    <button class="filter-btn">Jackets</button>
+    <button class="filter-btn">Accessories</button>
+    <button class="filter-btn">Shoes</button>
+  </div>
+  <div class="products">
+    <div class="product-card">
+      <div class="product-img" style="background:#f3f0ff">👕<span class="product-badge badge-new">NEW</span></div>
+      <div class="product-info">
+        <div class="product-brand">Premium Basics</div>
+        <div class="product-name">Classic Fit Tee — Black</div>
+        <div class="product-price">$49.00</div>
+        <div class="product-colors"><span class="color-dot" style="background:#000"></span><span class="color-dot" style="background:#fff"></span><span class="color-dot" style="background:#6366f1"></span></div>
+      </div>
+    </div>
+    <div class="product-card">
+      <div class="product-img" style="background:#fef3c7">🧥<span class="product-badge badge-hot">HOT</span></div>
+      <div class="product-info">
+        <div class="product-brand">Urban Layer</div>
+        <div class="product-name">Oversized Denim Jacket</div>
+        <div class="product-price">$89.00 <s>$149.00</s></div>
+        <div class="product-colors"><span class="color-dot" style="background:#3b82f6"></span><span class="color-dot" style="background:#1a1a2e"></span></div>
+      </div>
+    </div>
+    <div class="product-card">
+      <div class="product-img" style="background:#fce7f3">👟<span class="product-badge badge-sale">-30%</span></div>
+      <div class="product-info">
+        <div class="product-brand">AirStep</div>
+        <div class="product-name">Cloud Runner Pro — White</div>
+        <div class="product-price">$119.00 <s>$170.00</s></div>
+        <div class="product-colors"><span class="color-dot" style="background:#fff"></span><span class="color-dot" style="background:#d1d5db"></span><span class="color-dot" style="background:#000"></span><span class="color-dot" style="background:#ef4444"></span></div>
+      </div>
+    </div>
+    <div class="product-card">
+      <div class="product-img" style="background:#ecfdf5">👜</div>
+      <div class="product-info">
+        <div class="product-brand">Minimal</div>
+        <div class="product-name">Leather Crossbody Bag</div>
+        <div class="product-price">$79.00</div>
+        <div class="product-colors"><span class="color-dot" style="background:#8b4513"></span><span class="color-dot" style="background:#1a1a2e"></span></div>
+      </div>
+    </div>
+    <div class="product-card">
+      <div class="product-img" style="background:#f0fdf4">⌚<span class="product-badge badge-new">NEW</span></div>
+      <div class="product-info">
+        <div class="product-brand">TimeCraft</div>
+        <div class="product-name">Minimalist Watch — Silver</div>
+        <div class="product-price">$199.00</div>
+        <div class="product-colors"><span class="color-dot" style="background:#c0c0c0"></span><span class="color-dot" style="background:#ffd700"></span><span class="color-dot" style="background:#1a1a2e"></span></div>
+      </div>
+    </div>
+    <div class="product-card">
+      <div class="product-img" style="background:#fff1f2">🧢<span class="product-badge badge-hot">TREND</span></div>
+      <div class="product-info">
+        <div class="product-brand">StreetFlex</div>
+        <div class="product-name">Dad Cap — Washed Black</div>
+        <div class="product-price">$34.00</div>
+        <div class="product-colors"><span class="color-dot" style="background:#1a1a2e"></span><span class="color-dot" style="background:#d1d5db"></span><span class="color-dot" style="background:#8b5cf6"></span></div>
+      </div>
+    </div>
+  </div>
+  <footer>© 2026 LuxeCart. All rights reserved. Made with 💜</footer>
+</body>
+</html>

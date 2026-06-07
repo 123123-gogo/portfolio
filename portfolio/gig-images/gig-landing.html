@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1280, height=769">
+<title>Gig Image - Landing Page</title>
+<style>
+  body{
+    width:1280px;height:769px;margin:0;overflow:hidden;
+    font-family:'Inter',-apple-system,sans-serif;
+    background:linear-gradient(135deg,#0c0c1e 0%,#131a2e 100%);
+    display:flex;align-items:center;justify-content:center;
+  }
+  .card{
+    width:1240px;height:730px;
+    background:linear-gradient(160deg,#111827 0%,#1e1e3a 100%);
+    border:1px solid rgba(168,85,247,0.2);
+    border-radius:28px;padding:50px 60px;
+    display:flex;gap:50px;align-items:center;
+    position:relative;overflow:hidden;
+  }
+  .card::before{
+    content:'';position:absolute;top:-80px;right:-80px;
+    width:450px;height:450px;
+    background:radial-gradient(circle,rgba(168,85,247,0.1),transparent 70%);
+    pointer-events:none;
+  }
+  .left{flex:1;position:relative;z-index:1}
+  .badge{
+    display:inline-block;padding:8px 20px;border-radius:100px;
+    background:rgba(168,85,247,0.15);color:#c084fc;
+    font-size:0.9rem;font-weight:700;margin-bottom:20px;letter-spacing:1px;
+  }
+  h1{
+    font-size:3.2rem;font-weight:900;color:#fff;line-height:1.2;margin-bottom:16px;letter-spacing:-1px;
+  }
+  h1 span{color:transparent;background:linear-gradient(135deg,#a855f7,#ec4899);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+  .sub{
+    font-size:1.15rem;color:#94a3b8;margin-bottom:32px;max-width:520px;line-height:1.6;
+  }
+  .bullets{display:flex;flex-direction:column;gap:12px}
+  .bullet{display:flex;align-items:center;gap:12px;font-size:1rem;color:#cbd5e1}
+  .bullet-icon{
+    width:28px;height:28px;border-radius:8px;background:rgba(168,85,247,0.15);
+    display:flex;align-items:center;justify-content:center;font-size:0.9rem;flex-shrink:0;
+  }
+  .right{
+    width:420px;height:500px;
+    background:linear-gradient(180deg,#f8fafc,#e2e8f0);border-radius:16px;
+    position:relative;z-index:1;overflow:hidden;
+    box-shadow:0 30px 60px rgba(0,0,0,0.4);
+  }
+  .mock-nav{height:44px;background:#fff;border-bottom:1px solid #e5e7eb;display:flex;align-items:center;padding:0 16px;gap:16px}
+  .mock-nav-dot{width:8px;height:8px;border-radius:50%;background:#d1d5db}
+  .mock-hero{height:130px;background:linear-gradient(135deg,#6366f1,#8b5cf6);padding:20px}
+  .mock-hero-bar{width:60%;height:12px;background:rgba(255,255,255,0.3);border-radius:6px;margin-bottom:10px}
+  .mock-hero-bar.short{width:35%;height:8px}
+  .mock-section{padding:16px}
+  .mock-sec-title{width:40%;height:10px;background:#cbd5e1;border-radius:5px;margin-bottom:12px}
+  .mock-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
+  .mock-box{height:50px;background:#f1f5f9;border-radius:8px}
+  .mock-footer{height:30px;background:#1e293b;margin-top:auto}
+  /* phone mock */
+  .phone-mock{
+    position:absolute;bottom:-10px;right:-30px;
+    width:140px;height:240px;background:#1e293b;border-radius:20px 20px 0 0;
+    border:3px solid #334155;border-bottom:none;
+    z-index:2;box-shadow:-5px -5px 20px rgba(0,0,0,0.3);
+  }
+  .phone-mock::after{content:'';position:absolute;top:8px;left:50%;transform:translateX(-50%);width:40px;height:4px;background:#475569;border-radius:2px}
+  .phone-screen{padding:16px 10px;margin-top:18px}
+  .ps-line{height:6px;background:#334155;border-radius:3px;margin-bottom:8px}
+  .ps-box{height:40px;background:#475569;border-radius:6px;margin-top:12px}
+  .price-tag{
+    position:absolute;top:40px;right:60px;
+    padding:12px 24px;border-radius:12px;
+    background:linear-gradient(135deg,#a855f7,#ec4899);
+    color:#fff;font-weight:800;font-size:1.3rem;z-index:2;
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="left">
+      <div class="badge">📄 LANDING PAGE BUILDER</div>
+      <h1>Custom <span>Landing Pages</span> That Convert</h1>
+      <p class="sub">Beautiful, responsive, fast-loading landing pages built from scratch. Perfect for products, startups, and campaigns.</p>
+      <div class="bullets">
+        <div class="bullet"><span class="bullet-icon">🎨</span> Modern design — tailored to your brand</div>
+        <div class="bullet"><span class="bullet-icon">📱</span> Fully responsive — perfect on mobile and desktop</div>
+        <div class="bullet"><span class="bullet-icon">⚡</span> Fast loading — optimized for speed and SEO</div>
+        <div class="bullet"><span class="bullet-icon">🔄</span> One free revision included</div>
+      </div>
+    </div>
+    <div class="right">
+      <div class="mock-nav"><div class="mock-nav-dot"></div><div class="mock-nav-dot"></div><div class="mock-nav-dot"></div></div>
+      <div class="mock-hero">
+        <div class="mock-hero-bar"></div>
+        <div class="mock-hero-bar short"></div>
+      </div>
+      <div class="mock-section">
+        <div class="mock-sec-title"></div>
+        <div class="mock-grid">
+          <div class="mock-box"></div><div class="mock-box"></div><div class="mock-box"></div>
+        </div>
+      </div>
+      <div class="mock-footer" style="height:26px;margin-top:12px"></div>
+      <div class="phone-mock">
+        <div class="phone-screen">
+          <div class="ps-line"></div><div class="ps-line" style="width:70%"></div>
+          <div class="ps-box"></div>
+          <div class="ps-line"></div><div class="ps-line" style="width:50%"></div>
+        </div>
+      </div>
+    </div>
+    <div class="price-tag">From $150</div>
+  </div>
+</body>
+</html>

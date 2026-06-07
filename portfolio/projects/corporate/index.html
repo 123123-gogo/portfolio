@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NexGen — Digital Solutions</title>
+<style>
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Inter',-apple-system,sans-serif;color:#1a1a2e;line-height:1.6}
+  /* NAV */
+  .nav{display:flex;justify-content:space-between;align-items:center;padding:20px 60px;background:#fff;border-bottom:1px solid #e5e7eb}
+  .nav-logo{font-size:1.6rem;font-weight:800;color:#2563eb}
+  .nav-links{display:flex;gap:32px;list-style:none}
+  .nav-links a{color:#4b5563;text-decoration:none;font-weight:500;font-size:0.95rem}
+  .nav-links a:hover{color:#2563eb}
+  .nav-btn{padding:12px 28px;background:#2563eb;color:#fff;border-radius:8px;text-decoration:none;font-weight:600;font-size:0.9rem;transition:0.3s}
+  .nav-btn:hover{background:#1d4ed8;transform:translateY(-2px);box-shadow:0 8px 25px rgba(37,99,235,0.3)}
+  /* HERO */
+  .hero{padding:100px 60px;display:flex;align-items:center;gap:60px;min-height:85vh;background:linear-gradient(180deg,#f0f4ff 0%,#fff 100%)}
+  .hero-text{flex:1}
+  .hero-badge{display:inline-block;padding:6px 18px;background:#dbeafe;color:#1e40af;border-radius:100px;font-size:0.85rem;font-weight:600;margin-bottom:20px}
+  .hero h1{font-size:3.5rem;font-weight:800;line-height:1.15;margin-bottom:20px}
+  .hero h1 span{color:#2563eb}
+  .hero p{font-size:1.15rem;color:#6b7280;max-width:480px;margin-bottom:32px}
+  .hero-btns{display:flex;gap:16px}
+  .btn-primary{padding:14px 36px;background:#2563eb;color:#fff;border-radius:10px;text-decoration:none;font-weight:600;transition:0.3s}
+  .btn-primary:hover{background:#1d4ed8;transform:translateY(-2px);box-shadow:0 10px 35px rgba(37,99,235,0.35)}
+  .btn-outline{padding:14px 36px;border:2px solid #d1d5db;color:#374151;border-radius:10px;text-decoration:none;font-weight:600;transition:0.3s}
+  .btn-outline:hover{border-color:#2563eb;color:#2563eb}
+  .hero-visual{flex:1;display:flex;justify-content:center}
+  .hero-card{width:420px;height:340px;background:#fff;border-radius:20px;box-shadow:0 30px 80px rgba(0,0,0,0.1);padding:30px}
+  .hc-bar{height:8px;background:#e5e7eb;border-radius:4px;margin-bottom:16px;width:60%}
+  .hc-circle{width:50px;height:50px;border-radius:50%;background:#2563eb;margin-bottom:20px}
+  .hc-line{height:12px;background:#f3f4f6;border-radius:6px;margin-bottom:12px}
+  .hc-line.short{width:70%}
+  .hc-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}
+  .hc-box{height:80px;background:#f9fafb;border-radius:12px;border:1px solid #f3f4f6}
+  /* SERVICES */
+  .services{padding:100px 60px;text-align:center}
+  .section-label{color:#2563eb;font-weight:600;text-transform:uppercase;letter-spacing:2px;font-size:0.85rem;margin-bottom:10px}
+  .section-title{font-size:2.5rem;font-weight:800;margin-bottom:16px}
+  .section-sub{color:#6b7280;max-width:550px;margin:0 auto 60px}
+  .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;max-width:1000px;margin:0 auto}
+  .svc-card{padding:36px 28px;border-radius:16px;border:1px solid #e5e7eb;text-align:left;transition:0.3s}
+  .svc-card:hover{transform:translateY(-6px);box-shadow:0 20px 50px rgba(0,0,0,0.08)}
+  .svc-icon{width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:1.4rem;margin-bottom:18px}
+  .svc-card h3{font-size:1.2rem;margin-bottom:8px}
+  .svc-card p{color:#6b7280;font-size:0.95rem}
+  /* CTA */
+  .cta{padding:100px 60px;text-align:center;background:#2563eb;color:#fff}
+  .cta h2{font-size:2.5rem;font-weight:800;margin-bottom:16px}
+  .cta p{opacity:0.9;margin-bottom:30px;font-size:1.1rem}
+  .cta .btn-white{padding:14px 36px;background:#fff;color:#2563eb;border-radius:10px;text-decoration:none;font-weight:700;font-size:1rem;transition:0.3s}
+  .cta .btn-white:hover{transform:translateY(-2px);box-shadow:0 10px 40px rgba(0,0,0,0.2)}
+  /* FOOTER */
+  footer{text-align:center;padding:30px;color:#9ca3af;font-size:0.85rem}
+  @media(max-width:768px){
+    .hero{flex-direction:column;padding:60px 24px}.hero h1{font-size:2.2rem}
+    .services-grid{grid-template-columns:1fr}.services{padding:60px 24px}
+    .nav{padding:16px 24px}.nav-links a{font-size:0.8rem}
+  }
+</style>
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-logo">NexGen</div>
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li><li><a href="#">Services</a></li><li><a href="#">About</a></li><li><a href="#">Contact</a></li>
+    </ul>
+    <a href="#" class="nav-btn">Get Started</a>
+  </nav>
+  <section class="hero">
+    <div class="hero-text">
+      <div class="hero-badge">⭐ Trusted by 500+ companies</div>
+      <h1>Grow your business with <span>smart digital</span> solutions</h1>
+      <p>We help companies modernize their digital presence, increase conversions, and scale faster with cutting-edge technology.</p>
+      <div class="hero-btns">
+        <a href="#" class="btn-primary">Start Free Trial</a>
+        <a href="#" class="btn-outline">Learn More →</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-card">
+        <div class="hc-circle"></div>
+        <div class="hc-bar"></div>
+        <div class="hc-line"></div>
+        <div class="hc-line short"></div>
+        <div class="hc-grid">
+          <div class="hc-box"></div><div class="hc-box"></div>
+          <div class="hc-box"></div><div class="hc-box"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="services">
+    <div class="section-label">What We Offer</div>
+    <h2 class="section-title">Our Core Services</h2>
+    <p class="section-sub">Everything you need to build a powerful online presence in one place.</p>
+    <div class="services-grid">
+      <div class="svc-card">
+        <div class="svc-icon" style="background:#dbeafe;color:#2563eb">🌐</div>
+        <h3>Web Development</h3>
+        <p>Custom websites built with modern technology. Fast, responsive, and optimized for search engines.</p>
+      </div>
+      <div class="svc-card">
+        <div class="svc-icon" style="background:#d1fae5;color:#059669">📊</div>
+        <h3>Digital Strategy</h3>
+        <p>Data-driven strategies to grow your online presence and convert visitors into loyal customers.</p>
+      </div>
+      <div class="svc-card">
+        <div class="svc-icon" style="background:#ede9fe;color:#7c3aed">📱</div>
+        <h3>UI/UX Design</h3>
+        <p>Beautiful, user-friendly interfaces that make your customers love using your product.</p>
+      </div>
+    </div>
+  </section>
+  <section class="cta">
+    <h2>Ready to grow your business?</h2>
+    <p>Let's discuss your project. Free consultation, no commitment.</p>
+    <a href="#" class="btn-white">Contact Us Today</a>
+  </section>
+  <footer>© 2026 NexGen Digital. All rights reserved.</footer>
+</body>
+</html>

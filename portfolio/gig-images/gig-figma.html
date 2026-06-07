@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1280, height=769">
+<title>Gig Image - Figma to Code</title>
+<style>
+  body{
+    width:1280px;height:769px;margin:0;overflow:hidden;
+    font-family:'Inter',-apple-system,sans-serif;
+    background:linear-gradient(135deg,#0a0f1e 0%,#111a2e 100%);
+    display:flex;align-items:center;justify-content:center;
+  }
+  .card{
+    width:1240px;height:730px;
+    background:linear-gradient(160deg,#0f172a 0%,#1a2440 100%);
+    border:1px solid rgba(14,165,233,0.2);
+    border-radius:28px;padding:50px 60px;
+    display:flex;gap:50px;align-items:center;
+    position:relative;overflow:hidden;
+  }
+  .card::before{
+    content:'';position:absolute;top:-100px;right:-100px;
+    width:500px;height:500px;
+    background:radial-gradient(circle,rgba(14,165,233,0.1),transparent 70%);
+    pointer-events:none;
+  }
+  .left{flex:1;position:relative;z-index:1}
+  .badge{
+    display:inline-block;padding:8px 20px;border-radius:100px;
+    background:rgba(14,165,233,0.12);color:#38bdf8;
+    font-size:0.9rem;font-weight:700;margin-bottom:20px;letter-spacing:1px;
+  }
+  h1{
+    font-size:3.2rem;font-weight:900;color:#fff;line-height:1.2;margin-bottom:16px;letter-spacing:-1px;
+  }
+  h1 span{color:#38bdf8}
+  .sub{
+    font-size:1.15rem;color:#94a3b8;margin-bottom:32px;max-width:520px;line-height:1.6;
+  }
+  .bullets{display:flex;flex-direction:column;gap:12px}
+  .bullet{display:flex;align-items:center;gap:12px;font-size:1rem;color:#cbd5e1}
+  .bullet-icon{
+    width:28px;height:28px;border-radius:8px;background:rgba(14,165,233,0.12);
+    display:flex;align-items:center;justify-content:center;font-size:0.9rem;flex-shrink:0;
+  }
+  .right{
+    width:420px;height:500px;position:relative;z-index:1;
+    display:flex;align-items:center;gap:16px;
+  }
+  .figma-panel{
+    flex:1;height:100%;
+    background:#1e1e2e;border-radius:20px;border:1px solid rgba(255,255,255,0.08);
+    padding:20px;display:flex;flex-direction:column;gap:10px;
+  }
+  .fp-label{font-size:0.7rem;color:#a1a1aa;text-transform:uppercase;letter-spacing:2px;text-align:center}
+  .fp-artboard{
+    flex:1;background:#fff;border-radius:12px;
+    display:flex;flex-direction:column;overflow:hidden;
+  }
+  .fpa-header{height:36px;background:#6366f1;display:flex;align-items:center;padding:0 12px;gap:8px}
+  .fpa-hdot{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,0.5)}
+  .fpa-body{flex:1;padding:16px;display:flex;flex-direction:column;gap:8px}
+  .fpa-line{height:8px;background:#e5e7eb;border-radius:4px}
+  .fpa-box{flex:1;background:#f3f4f6;border-radius:8px;margin-top:4px}
+  .arrow-symbol{
+    font-size:2rem;color:#38bdf8;flex-shrink:0;
+  }
+  .code-panel{
+    flex:1;height:100%;
+    background:#1a1a26;border-radius:20px;border:1px solid rgba(74,222,128,0.2);
+    padding:20px;display:flex;flex-direction:column;gap:8px;
+  }
+  .cp-label{font-size:0.7rem;color:#4ade80;text-transform:uppercase;letter-spacing:2px;text-align:center}
+  .cp-line{height:8px;background:rgba(255,255,255,0.06);border-radius:4px}
+  .cp-line.hl{background:rgba(74,222,128,0.3)}
+  .check-mark{
+    position:absolute;bottom:20px;right:40px;
+    width:60px;height:60px;border-radius:50%;
+    background:linear-gradient(135deg,#22c55e,#10b981);
+    display:flex;align-items:center;justify-content:center;
+    font-size:2rem;color:#fff;z-index:3;
+    box-shadow:0 10px 30px rgba(34,197,94,0.4);
+  }
+  .price-tag{
+    position:absolute;top:40px;right:60px;
+    padding:12px 24px;border-radius:12px;
+    background:linear-gradient(135deg,#0ea5e9,#22d3ee);
+    color:#0a0f1e;font-weight:800;font-size:1.3rem;z-index:2;
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="left">
+      <div class="badge">🎨 FIGMA TO CODE SPECIALIST</div>
+      <h1>Your <span>Figma Design</span> → Pixel-Perfect Code</h1>
+      <p class="sub">I convert your Figma, PSD, or Sketch designs into clean, responsive HTML/CSS. Every pixel matched exactly.</p>
+      <div class="bullets">
+        <div class="bullet"><span class="bullet-icon">🎯</span> Pixel-perfect — every detail matches your design</div>
+        <div class="bullet"><span class="bullet-icon">📱</span> Fully responsive — works on all screen sizes</div>
+        <div class="bullet"><span class="bullet-icon">🧹</span> Clean code — well-organized, commented, easy to maintain</div>
+        <div class="bullet"><span class="bullet-icon">⚡</span> Fast turnaround — 2-3 days for most pages</div>
+      </div>
+    </div>
+    <div class="right">
+      <div class="figma-panel">
+        <div class="fp-label">Figma Design</div>
+        <div class="fp-artboard">
+          <div class="fpa-header"><span class="fpa-hdot"></span><span class="fpa-hdot"></span><span class="fpa-hdot"></span></div>
+          <div class="fpa-body">
+            <div class="fpa-line"></div><div class="fpa-line" style="width:60%"></div>
+            <div class="fpa-box"></div>
+            <div class="fpa-line" style="width:80%"></div><div class="fpa-line" style="width:40%"></div>
+          </div>
+        </div>
+      </div>
+      <div class="arrow-symbol">→</div>
+      <div class="code-panel">
+        <div class="cp-label">✓ CODE</div>
+        <div class="cp-line hl"></div>
+        <div class="cp-line"></div>
+        <div class="cp-line hl"></div>
+        <div class="cp-line"></div>
+        <div class="cp-line hl"></div>
+        <div class="cp-line"></div>
+        <div class="cp-line hl" style="width:70%"></div>
+      </div>
+    </div>
+    <div class="check-mark">✓</div>
+    <div class="price-tag">From $200</div>
+  </div>
+</body>
+</html>
